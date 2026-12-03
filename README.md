@@ -1,14 +1,20 @@
-#Erendira Miranda 
-# NPL Model
+# Rule-Based NLP Model
 
-##Requirements
-Python 3
-spaCy
-spaCy English language model
+Erendira Miranda
 
-##Instalation
-clone the repository:
-git clone clone https://github.com/0-erendira/cs569_rule_based_nlp.git
+## Requirements
+
+- Python 3
+- spaCy
+- spaCy English language model
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/0-erendira/cs569_rule_based_nlp.git
+cd cs569_rule_based_nlp
 
 Create a virtual environment:
 python3 -m venv .venv
